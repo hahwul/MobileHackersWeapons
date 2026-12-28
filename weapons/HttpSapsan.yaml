@@ -1,0 +1,9 @@
+---
+name: HttpSapsan
+description: On-device HTTP(S) traffic inspector for Android. Captures, decrypts, edits, mocks and replays app requests without a computer
+url: https://github.com/flesh91/httpsapsan
+category: Android
+type: Proxy
+platform: []
+lang: Dart
+tags: [Monitor]
